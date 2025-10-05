@@ -220,6 +220,19 @@ border-radius: 40%</string>
          <string>عدد التمارين : </string>
         </property>
        </widget>
+       <widget class="QLabel" name="labelLicensecategory">
+        <property name="geometry">
+         <rect>
+          <x>510</x>
+          <y>210</y>
+          <width>58</width>
+          <height>18</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>الصنف : &lt;strong&gt;ب&lt;strong&gt;</string>
+        </property>
+       </widget>
       </widget>
      </widget>
     </item>
