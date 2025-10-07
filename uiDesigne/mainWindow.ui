@@ -136,7 +136,7 @@
          </rect>
         </property>
         <property name="text">
-         <string>اجراء امتحان</string>
+         <string>إجراء امتحان</string>
         </property>
        </widget>
        <widget class="QPushButton" name="pushButtonExercice">
@@ -149,7 +149,7 @@
          </rect>
         </property>
         <property name="text">
-         <string>اجراء تمرين</string>
+         <string>إجراء تمرين</string>
         </property>
        </widget>
        <widget class="QPushButton" name="pushButtonSettings">
@@ -162,7 +162,7 @@
          </rect>
         </property>
         <property name="text">
-         <string>الاعدادات</string>
+         <string>الإعدادات</string>
         </property>
        </widget>
        <widget class="QLabel" name="labelFullName">
@@ -178,7 +178,7 @@
          <string>الاسم و اللقب</string>
         </property>
        </widget>
-       <widget class="QLabel" name="labelImage">
+       <widget class="QLabel" name="labelAvatar">
         <property name="geometry">
          <rect>
           <x>330</x>
@@ -204,7 +204,7 @@
 border-radius: 40%</string>
         </property>
         <property name="text">
-         <string>Image</string>
+         <string/>
         </property>
        </widget>
        <widget class="QLabel" name="labelExerciceCount">
@@ -217,7 +217,7 @@ border-radius: 40%</string>
          </rect>
         </property>
         <property name="text">
-         <string>عدد التمارين : </string>
+         <string>عدد التمارين المجراة : </string>
         </property>
        </widget>
        <widget class="QLabel" name="labelLicensecategory">
@@ -225,12 +225,38 @@ border-radius: 40%</string>
          <rect>
           <x>510</x>
           <y>210</y>
-          <width>58</width>
+          <width>91</width>
           <height>18</height>
          </rect>
         </property>
         <property name="text">
          <string>الصنف : &lt;strong&gt;ب&lt;strong&gt;</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="labelCorrectAnswerCount">
+        <property name="geometry">
+         <rect>
+          <x>530</x>
+          <y>150</y>
+          <width>151</width>
+          <height>18</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>عدد الإجابات الصحيحة : </string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="labelWrongAnswerCount">
+        <property name="geometry">
+         <rect>
+          <x>567</x>
+          <y>180</y>
+          <width>121</width>
+          <height>20</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>عدد الإجابات الخاطئة : </string>
         </property>
        </widget>
       </widget>
